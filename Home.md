@@ -6,4 +6,4 @@ OpenFRM is built around a spreadsheet with six different tabs (“modules”). E
 
 
 
-![File:image|frame](https://github.com/pametnijazgrada/OpenFRM/blob/master/IMG/OpenFRM.jpg)
+![](https://github.com/pametnijazgrada/OpenFRM/blob/master/IMG/OpenFRM.jpg | frame)
