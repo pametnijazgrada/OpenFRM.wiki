@@ -1,4 +1,4 @@
-### Extended OpenFRM manual
+# Extended OpenFRM manual
 
 ### **1. INTRO**
 The Open Financial Review Model (“Open FRM”) is is a cost-calculation and Life Cycle Cost Analysis (LCCA) tool – for developing, maintaining and operating multi-apartment buildings. This  open-source toolkit gives insight into the anticipated financial flows during the process of developing a multi-apartment building and throughout a 35-years period of running it. As it can be easily adapted to individual needs, self-developing co-ops can quickly gain insight into the financial / spatial feasibility and the affordability of their housing project.
