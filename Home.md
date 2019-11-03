@@ -7,4 +7,4 @@ OpenFRM is built around a spreadsheet with six different tabs (“modules”). E
 
 
 
-![](https://moba.coop/wp-content/uploads/2019/10/landing_page.jpg)
+![](https://github.com/pametnijazgrada/OpenFRM/blob/master/IMG/OpenFRM.jpg)
