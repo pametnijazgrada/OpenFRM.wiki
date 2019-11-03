@@ -10,20 +10,21 @@ When you start working with OpenFRM, it is good practice to make a copy of the .
 
 ### 2.2  A quick intro into working with the modules
 
+When you open the tool, you arrive at the Landing Page. It contains some basic information and links that can be useful when working with OpenFRM. This page is foremost a starting point from where you will navigate through the rest of the spreadsheet.
+
 <kbd>
-  <img src="https://github.com/pametnijazgrada/OpenFRM/blob/master/IMG/OpenFRM-LP.png" width="250">
+  <img src="https://github.com/pametnijazgrada/OpenFRM/blob/master/IMG/OpenFRM-LP.png" width="500">
 </kbd>
 
-When you open the tool, you arrive at the Landing Page. It contains some basic information and links that can be useful when working with OpenFRM. This page is foremost a starting point from where you will navigate through the rest of the spreadsheet.
 
 In the bar at the bottom of the screen, you will find six other tabs (“modules”):
 
-Inputs / Outputs – a quick overview of the “specs” of your building
-Design – detailed data about its community formation and architectural design
-Build – detailed data about the building’s construction costs
-Finance – and overview of the capital structure to cover the investment
-Maintain & Operate – insight in the operational and maintenance costs
-LCCA (Life Cycle Cost Analysis) – an overview of the cash-flow and financial performance
+* Inputs / Outputs – a quick overview of the “specs” of your building
+* Design – detailed data about its community formation and architectural design
+* Build – detailed data about the building’s construction costs
+* Finance – and overview of the capital structure to cover the investment
+* Maintain & Operate – insight in the operational and maintenance costs
+* LCCA (Life Cycle Cost Analysis) – an overview of the cash-flow and financial performance
 
 By clicking the different tabs, you navigate through the modules.
 
@@ -33,7 +34,7 @@ Inside the six modules you will discover that parts of the sheet may be summariz
 
 Many fields contain notes that help you filling the data. Hover over the cell to display the text. In LibreOffice, the notes are indicated by a small red square on the side of a cell.
 
-2.3 Getting started with your project
+### 2.3 Getting started with your project
 
 Navigating to the In the INPUTS / OUTPUTS module, you start in the top (“inputs”) by indicating the scale of your multi-apartment building (m2, number of people, apartment size, etc.), noting the deposit each of the households will provide (entry fee, this can be 0) and choosing an energy class for the building. If you have detailed information available about the typology of the building (different apartment sizes, etc.) you use and expand the “detailed apartment typology” section. Make sure to provide your inputs in the fields marked blue.
 
