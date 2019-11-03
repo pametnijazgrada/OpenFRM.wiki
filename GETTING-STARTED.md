@@ -10,11 +10,11 @@ When you start working with OpenFRM, it is good practice to make a copy of the .
 
 ### 2.2  A quick intro into working with the modules
 
+<kbd>
+  <img src="https://github.com/pametnijazgrada/OpenFRM/blob/master/IMG/OpenFRM-LP.png" size="500">
+</kbd>
+
 When you open the tool, you arrive at the Landing Page. It contains some basic information and links that can be useful when working with OpenFRM. This page is foremost a starting point from where you will navigate through the rest of the spreadsheet.
-
-
-
-
 
 In the bar at the bottom of the screen, you will find six other tabs (“modules”):
 
